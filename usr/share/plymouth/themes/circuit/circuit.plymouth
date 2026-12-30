@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=phyOS Circuit
+Description=phyOS logo on a chip with light pulses running along its traces
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/circuit
+ScriptFile=/usr/share/plymouth/themes/circuit/circuit.script
