@@ -175,7 +175,7 @@ for (i = 0; i < traces; i++) {
     trace[i].pad.SetPosition(cx + trace[i].x[n] * u - pad_half, cy + trace[i].y[n] * u - pad_half, 9);
     trace[i].pad.SetOpacity(0);
     # spread the start times so pulses do not leave together
-    trace[i].offset = Math.Int(Math.Random() * (trace[i].len + GAP));
+    trace[i].offset = Math.Int(rand() * (trace[i].len + GAP));
 }
 
 # point at distance s along trace t, in screen coordinates
